@@ -1,0 +1,27 @@
+{
+    "version":  "0.4.0",
+    "date":  "2026-12-09",
+    "notes_url":  "https://github.com/ayasar2010-boop/Endof-IOT-firmware/releases/tag/v0.4.0",
+    "boards":  {
+                   "mainboard":  {
+                                     "url":  "https://ayasar2010-boop.github.io/Endof-IOT-firmware/releases/0.4.0/endof_iot-mainboard-0.4.0.bin",
+                                     "sha256":  "f8df8c1724b39b30aa7a34707fdad5b12b924a71e6ffa98cffc48a813ac172d1",
+                                     "size":  891168
+                                 },
+                   "supermini":  {
+                                     "url":  "https://ayasar2010-boop.github.io/Endof-IOT-firmware/releases/0.4.0/endof_iot-supermini-0.4.0.bin",
+                                     "sha256":  "c5173eca233bbb0f0d1a15050a394efbcc2683d2bb64488db608433776c775da",
+                                     "size":  892832
+                                 },
+                   "c6-supermini":  {
+                                        "url":  "https://ayasar2010-boop.github.io/Endof-IOT-firmware/releases/0.4.0/endof_iot-c6-supermini-0.4.0.bin",
+                                        "sha256":  "f1a6dcc04689453dcb1b2888f5203c6a67507c44d27a2ff6cccea71aaeb12f20",
+                                        "size":  1008240
+                                    },
+                   "xiao-c6":  {
+                                   "url":  "https://ayasar2010-boop.github.io/Endof-IOT-firmware/releases/0.4.0/endof_iot-xiao-c6-0.4.0.bin",
+                                   "sha256":  "021644f9de7903fde6a322b134679f2c13b92beeeb226b2b45537439d34efaf7",
+                                   "size":  994080
+                               }
+               }
+}
